@@ -1,0 +1,14 @@
+---
+title: " Representing the University of Bradford at the SSI Collaborations Workshop 2023 "
+description: "Representing the University of Bradford at the SSI Collaborations Workshop 2023"
+date: "5/04/2023"
+categories:
+  - Workshop
+---
+
+
+In May, Xenia Perez-Sitja, Data Stewardship Community Manager,  was invited to be on the Steering Committee of the 15th and largest of its kind Software Sustainability Insitute Collaborations Workshop 2023. She was also sponsored to attend the entire event and co-lead one of the day's sessions to discuss the benefits of champion programmes. This invite results from a successful partnership with the SSI through the UKRI-funded ELIXIR-UK 
+Fellowship led by Professor Krzysztof Poterlowicz. You can read more about it in the ELIXIR-UK news story. 
+
+
+![](../fig/ncn_logo.png)

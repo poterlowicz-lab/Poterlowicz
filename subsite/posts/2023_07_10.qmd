@@ -1,0 +1,17 @@
+---
+title: "Katarzyna Kamieniecka receives 2023 Galaxy Community Conference (GCC2023) fellowship"
+description: " Katarzyna Kamieniecka receives 2023 Galaxy Community Conference (GCC2023) fellowship "
+date: "07/10/2023"
+categories:
+  - News
+  - Conference
+  - Galaxy Community Conference
+---
+
+
+Katarzyna Kamieniecka, University of Bradford Lead Data Stewardship Trainer, has been selected as a recipient of the fellowship program for the Galaxy Community Conference 2023 in Australia. 
+Together with  Professor Krzysztof Poterlowicz, she took a part in Galaxy Community Staff Exchange Programme and presented her work on FAIR Data management training in the form of both a talk and an interactive poster.
+
+
+
+![](../fig/posts/2023_07_10/GCC2023.png)

@@ -1,0 +1,17 @@
+---
+title: "University of Bradford present across diverse areas at the 2023 ELIXIR All Hands meeting"
+description: "University of Bradford present across diverse areas at the 2023 ELIXIR All Hands meeting"
+date: "6/08/2023"
+categories:
+  - Conference
+  - ELIXIR
+  - ELIXIR All Hands 
+  - Greece
+---
+
+The meeting brought together ELIXIR members across Europe  to discuss achievements future plans. Katarzyna Kamieniecka, Lead Data Stewardship Trainer, with Professor Krzysztof Poterlowicz, delivered training focusing on human copy number variation and machine learning. 
+
+She also presented the poster on the Data Stewardshing Fellowship led by the University of Bradford. Xenia Perez-Sitja, Community Manager of this initiative, also led a workshop on training gaps in data management and presented the work of the ELIXIR Research Data Management Trainer Network.
+
+
+![](../fig/posts/2023_06_08/ELIXIR-alhands-2.png)
